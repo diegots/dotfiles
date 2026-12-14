@@ -2,4 +2,4 @@
 
 Built as the reference frontend for the Libretro API, its goal is to separate the emulation engine (the core) from the user interface, controls, audio/video output, and platform-specific code.
 
-Launch in 2010.
+Launched in 2010.

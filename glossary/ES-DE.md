@@ -2,4 +2,4 @@
 
 Available for Linux/Debian, Windows, macOS, and Android.
 
-Launch 2021.
+Launched 2021.
